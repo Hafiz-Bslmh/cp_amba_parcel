@@ -2,17 +2,19 @@
 
     <!-- Gran Max Card -->
     <div class="bg-white rounded-3xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-slate-200 overflow-hidden group">
-        <div class="aspect-[16/10] sm:h-64 overflow-hidden relative bg-slate-200">
-            <img src="{{ asset('assets/img/grandmax.jpg') }}" alt="Daihatsu Gran Max Blind Van ANTERA" loading="lazy"
-                decoding="async"
-                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+        <div class="relative w-full flex justify-center bg-white">
+            <div class="w-full sm:w-[70%] h-64 overflow-hidden relative bg-slate-200">
+                <img src="{{ asset('assets/img/grandmax.jpg') }}" alt="Daihatsu Gran Max Blind Van ANTERA" loading="lazy"
+                    decoding="async"
+                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
 
-            <!-- Gradient & Judul Card -->
-            <div class="absolute inset-0 bg-gradient-to-t from-navy/80 to-transparent"></div>
-            <h3 class="absolute bottom-6 left-6 text-3xl font-heading font-bold text-white">Daihatsu Gran
-                Max</h3>
-            <div class="absolute top-4 right-4 bg-[#f58220] text-white text-xs font-bold px-3 py-1 rounded-full">
-                Kapasitas Besar</div>
+                <!-- Gradient & Judul Card -->
+                <div class="absolute inset-0 bg-gradient-to-t from-navy/80 to-transparent"></div>
+                <h3 class="absolute bottom-6 left-6 text-3xl font-heading font-bold text-white">Daihatsu Gran
+                    Max</h3>
+                <div class="absolute top-4 right-4 bg-[#f58220] text-white text-xs font-bold px-3 py-1 rounded-full">
+                    Kapasitas Besar</div>
+            </div>
         </div>
         <div class="p-8">
             <p class="text-slate-600 mb-6 text-sm leading-relaxed">Varian <em>Blind Van</em> dengan ruang
@@ -33,17 +35,19 @@
 
     <!-- Sigra Card -->
     <div class="bg-white rounded-3xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-slate-200 overflow-hidden group">
-        <div class="aspect-[16/10] sm:h-64 overflow-hidden relative bg-slate-200">
-            <img src="{{ asset('assets/img/sigra.jpg') }}" alt="Daihatsu Sigra ANTERA" loading="lazy" decoding="async"
-                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+        <div class="relative w-full flex justify-center bg-white">
+            <div class="w-full sm:w-[70%] h-64 overflow-hidden relative bg-slate-200">
+                <img src="{{ asset('assets/img/sigra.jpg') }}" alt="Daihatsu Sigra ANTERA" loading="lazy" decoding="async"
+                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
 
-            <!-- Gradient & Judul Card -->
-            <div class="absolute inset-0 bg-gradient-to-t from-navy/80 to-transparent"></div>
-            <h3 class="absolute bottom-6 left-6 text-3xl font-heading font-bold text-white">Daihatsu Sigra
-            </h3>
-            <div class="absolute top-4 right-4 bg-[#f58220] text-white text-xs font-bold px-3 py-1 rounded-full">
-                Gesit & Irit</div>
+                <!-- Gradient & Judul Card -->
+                <div class="absolute inset-0 bg-gradient-to-t from-navy/80 to-transparent"></div>
+                <h3 class="absolute bottom-6 left-6 text-3xl font-heading font-bold text-white">Daihatsu Sigra
+                </h3>
+                <div class="absolute top-4 right-4 bg-[#f58220] text-white text-xs font-bold px-3 py-1 rounded-full">
+                    Gesit & Irit</div>
 
+            </div>
         </div>
         <div class="p-8">
             <p class="text-slate-600 mb-6 text-sm leading-relaxed"><em>Mobil MPV</em> yang dapat dipertimbangkan
@@ -62,16 +66,18 @@
 
     <!-- Pickup Card -->
     <div class="bg-white rounded-3xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-slate-200 overflow-hidden group">
-        <div class="aspect-[16/10] sm:h-64 overflow-hidden relative bg-slate-200">
-            <img src="{{ asset('assets/img/pickup.jpg') }}" alt="Daihatsu Gran Max Blind Van ANTERA" loading="lazy"
-                decoding="async"
-                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+        <div class="relative w-full flex justify-center bg-white">
+            <div class="w-full sm:w-[70%] h-64 overflow-hidden relative bg-slate-200">
+                <img src="{{ asset('assets/img/pickup.jpg') }}" alt="Daihatsu Gran Max Blind Van ANTERA" loading="lazy"
+                    decoding="async"
+                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
 
-            <!-- Gradient & Judul Card -->
-            <div class="absolute inset-0 bg-gradient-to-t from-navy/80 to-transparent"></div>
-            <h3 class="absolute bottom-6 left-6 text-3xl font-heading font-bold text-white">Suzuki Carry</h3>
-            <div class="absolute top-4 right-4 bg-[#122e6d] text-white text-xs font-bold px-3 py-1 rounded-full">
-                Gesit dan Irit</div>
+                <!-- Gradient & Judul Card -->
+                <div class="absolute inset-0 bg-gradient-to-t from-navy/80 to-transparent"></div>
+                <h3 class="absolute bottom-6 left-6 text-3xl font-heading font-bold text-white">Suzuki Carry</h3>
+                <div class="absolute top-4 right-4 bg-[#122e6d] text-white text-xs font-bold px-3 py-1 rounded-full">
+                    Gesit dan Irit</div>
+            </div>
         </div>
         <div class="p-8">
             <p class="text-slate-600 mb-6 text-sm leading-relaxed">Varian <em>Angkutan Terbuka</em> Cocok untuk usaha
@@ -91,16 +97,18 @@
 
     <!-- Mobilbox Card -->
     <div class="bg-white rounded-3xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-slate-200 overflow-hidden group">
-        <div class="aspect-[16/10] sm:h-64 overflow-hidden relative bg-slate-200">
-            <img src="{{ asset('assets/img/mobilbox.jpg') }}" alt="Daihatsu Gran Max Blind Van ANTERA" loading="lazy"
-                decoding="async"
-                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+        <div class="relative w-full flex justify-center bg-white">
+            <div class="w-full sm:w-[70%] h-64 overflow-hidden relative bg-slate-200">
+                <img src="{{ asset('assets/img/mobilbox.jpg') }}" alt="Daihatsu Gran Max Blind Van ANTERA" loading="lazy"
+                    decoding="async"
+                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
 
-            <!-- Gradient & Judul Card -->
-            <div class="absolute inset-0 bg-gradient-to-t from-navy/80 to-transparent"></div>
-            <h3 class="absolute bottom-6 left-6 text-3xl font-heading font-bold text-white">Mitsubisi Fuso</h3>
-            <div class="absolute top-4 right-4 bg-[#122e6d] text-white text-xs font-bold px-3 py-1 rounded-full">
-                Kapasitas Besar</div>
+                <!-- Gradient & Judul Card -->
+                <div class="absolute inset-0 bg-gradient-to-t from-navy/80 to-transparent"></div>
+                <h3 class="absolute bottom-6 left-6 text-3xl font-heading font-bold text-white">Mitsubisi Fuso</h3>
+                <div class="absolute top-4 right-4 bg-[#122e6d] text-white text-xs font-bold px-3 py-1 rounded-full">
+                    Kapasitas Besar</div>
+            </div>
         </div>
         <div class="p-8">
             <p class="text-slate-600 mb-6 text-sm leading-relaxed">Varian <em>Blind Van</em> Dapat di pertimbangkan
