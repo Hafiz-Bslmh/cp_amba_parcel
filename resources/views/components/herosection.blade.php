@@ -1,7 +1,22 @@
-
 <div>
-    <section class="bg-gray-950 pt-[65px]">
-        <div class="grid max-w-screen-xl px-4 py-8 mx-auto lg:gap-8 xl:gap-0 lg:py-16 lg:grid-cols-12">
+    <section class="relative pt-[65px] overflow-hidden bg-gray-950">
+
+        <!-- VIDEO BACKGROUND -->
+        <video
+            class="absolute inset-0 w-full h-full object-cover"
+            autoplay
+            muted
+            loop
+            playsinline
+        >
+            <source src="{{ asset('assets/vid-promo.mp4') }}" type="video/mp4">
+        </video>
+
+        <!-- OVERLAY -->
+        <div class="absolute inset-0 bg-gray-950/65"></div>
+
+        <!-- KONTEN -->
+        <div class="relative grid max-w-screen-xl px-4 py-8 mx-auto lg:gap-8 xl:gap-0 lg:py-16 lg:grid-cols-12">
 
             <div class="mr-auto place-self-center lg:col-span-7">
 
@@ -26,8 +41,6 @@
                         <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"></path>
                     </svg>
                 </a>
-
-
 
             </div>
 
