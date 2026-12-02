@@ -38,7 +38,7 @@
                                 Pilihan Armada</a>
                         </li>
                         <li>
-                            <a href="#"
+                            <a href="{{ route('pengelolaan') }}"
                                 class="block py-2 px-3 {{ request()->routeIs('#')?'text-[#122e6d] font-bold':'' }} md:hover:text-[#f58220]">
                                 Sistem Pengelolaan</a>
                         </li>
@@ -46,11 +46,6 @@
                             <a href="{{ route('simulation') }}"
                                 class="block py-2 px-3 {{ request()->routeIs('#')?'text-[#122e6d] font-bold':'' }} md:hover:text-[#f58220]">
                                 Simulasi Hasil</a>
-                        </li>
-                        <li>
-                            <a href="#"
-                                class="block py-2 px-3 {{ request()->routeIs('#')?'text-[#122e6d] font-bold':'' }} md:hover:text-[#f58220]">
-                                Tentang Kami</a>
                         </li>
                     </ul>
                 </div>
