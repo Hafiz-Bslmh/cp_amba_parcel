@@ -15,4 +15,8 @@ class DashboardController extends Controller
     public function potential_simulation(){
         return view('dashboard.potential_simulation');
     }
+
+    public function sistem_pengelolaan(){
+        return view('dashboard.sistem_pengelolaan');
+    }
 }
